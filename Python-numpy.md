@@ -97,15 +97,31 @@ plt.imshow(img_arr)
 
 ### numpy 常用属性
 - shape #返回的是数字的形状，5行6列
+
 arr.shape
+
 (5,6)
 - ndim #数组的维度
+
 arr.ndim
+
 2
+
 - size #返回数字元素的个数
+
 arr.size
+
 30
+
 - dtype #返回的是数组元素的类型
+
 arr.dtype
+
 dtpye(int'64')
+
+
+***
+
+## numpy 索引切片
+
 
