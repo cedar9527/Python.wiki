@@ -48,5 +48,5 @@ plt.imshow(img_arr)
 </pre>
 > out 输出结果
 <pre>
-
+https://github.com/cedar9527/Python/blob/main/1.jpg
 </pre>
