@@ -1,5 +1,5 @@
 
-## Python numpy 模块
+# Python numpy 模块
 
 * Python <code>numpy</code> 模块 多维数组的运算
 
@@ -37,5 +37,16 @@ array([[1, 2, 3],
 
 - 数组存储的元素类必须统一
   * 优先级 字符串>浮点>整数
+---
+-把图片读取到numpy数组中的方法
 
+> in
+<pre>
+import matplotlib.pyplot as plt
+img_arr = plt.imread('./1.jpg')
+plt.imshow(img_arr)
+</pre>
+> out 输出结果
+<pre>
 
+</pre>
