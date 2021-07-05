@@ -21,4 +21,13 @@ arr
 <pre>
 array([1, 2, 3])
 </pre>
+---
+- 使用array（）创建一个多维数组
+> in
+<pre>
+arr = np.array([[1,2,3],[4,5,6]])
+arr
+</pre>
+
+
 
