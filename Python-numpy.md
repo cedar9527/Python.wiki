@@ -7,6 +7,18 @@
 * 使用`np.array()`创建
 * 使用`plt`创建
 * 使用`np.routines`函数创建
-> - 使用array()创建一个一维数组</p>
+---
+- 使用array()创建一个一维数组
 
-<pre>import numpy as np</pre>
+> in
+<pre>
+import numpy as np
+arr = np.array([1,2,3])
+arr
+</pre>
+
+> out 输出结果
+<pre>
+array([1, 2, 3])
+</pre>
+
